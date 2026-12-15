@@ -1,0 +1,190 @@
+{
+  "data": {
+    "raw_lines": 1067371,
+    "duplicate_lines": 34335,
+    "cancellation_lines": 19104,
+    "non_product_lines": 4790,
+    "non_positive_lines": 5928,
+    "cancelled_order_lines": 6227,
+    "clean_lines": 996987
+  },
+  "kpi": {
+    "revenue": 19034374.35,
+    "orders": 39246,
+    "customers": 5839,
+    "products": 4869,
+    "countries": 43,
+    "average_order_value": 485.00163965754473,
+    "uk_share": 0.8541550413502296,
+    "repeat_customer_share": 0.7237540674773077,
+    "nov_2011_vs_nov_2010": 0.02935284715755304
+  },
+  "rfm": {
+    "Champions": {
+      "customers": 827,
+      "share_of_customers": 0.1416,
+      "share_of_revenue": 0.5204
+    },
+    "Loyal customers": {
+      "customers": 1155,
+      "share_of_customers": 0.1978,
+      "share_of_revenue": 0.2822
+    },
+    "Potential loyalists": {
+      "customers": 705,
+      "share_of_customers": 0.1207,
+      "share_of_revenue": 0.0374
+    },
+    "New customers": {
+      "customers": 51,
+      "share_of_customers": 0.0087,
+      "share_of_revenue": 0.0011
+    },
+    "Promising": {
+      "customers": 115,
+      "share_of_customers": 0.0197,
+      "share_of_revenue": 0.0022
+    },
+    "Need attention": {
+      "customers": 268,
+      "share_of_customers": 0.0459,
+      "share_of_revenue": 0.018
+    },
+    "About to sleep": {
+      "customers": 382,
+      "share_of_customers": 0.0654,
+      "share_of_revenue": 0.0123
+    },
+    "Can't lose them": {
+      "customers": 73,
+      "share_of_customers": 0.0125,
+      "share_of_revenue": 0.0295
+    },
+    "At risk": {
+      "customers": 753,
+      "share_of_customers": 0.129,
+      "share_of_revenue": 0.0575
+    },
+    "Hibernating": {
+      "customers": 1510,
+      "share_of_customers": 0.2586,
+      "share_of_revenue": 0.0393
+    }
+  },
+  "retention": {
+    "month_1": 0.2089,
+    "month_6": 0.1841,
+    "month_12": 0.1841
+  },
+  "clv": {
+    "bgnbd_calibration": {
+      "r": 0.6843,
+      "alpha": 9.5525,
+      "a": 0.1481,
+      "b": 3.2005
+    },
+    "holdout_weeks": 26,
+    "holdout_actual": 7719,
+    "holdout_predicted": 7563.3,
+    "holdout_error": -0.0202,
+    "mae_per_customer": 1.043,
+    "correlation": 0.85,
+    "gamma_gamma": {
+      "p": 2.3956,
+      "q": 3.5556,
+      "v": 423.2239
+    },
+    "frequency_value_correlation": 0.131,
+    "expected_revenue_12m": 8107284.0,
+    "top_10pct_share_of_clv": 0.5647
+  },
+  "basket": {
+    "rules": 1052,
+    "top": [
+      {
+        "antecedent_name": "POPPY'S PLAYHOUSE LIVINGROOM ",
+        "consequent_name": "POPPY'S PLAYHOUSE BEDROOM ",
+        "support": 0.012,
+        "confidence": 0.817,
+        "lift": 45.725
+      },
+      {
+        "antecedent_name": "POPPY'S PLAYHOUSE LIVINGROOM ",
+        "consequent_name": "POPPY'S PLAYHOUSE KITCHEN",
+        "support": 0.012,
+        "confidence": 0.842,
+        "lift": 44.697
+      },
+      {
+        "antecedent_name": "POPPY'S PLAYHOUSE BEDROOM ",
+        "consequent_name": "POPPY'S PLAYHOUSE KITCHEN",
+        "support": 0.014,
+        "confidence": 0.792,
+        "lift": 42.046
+      },
+      {
+        "antecedent_name": "SMALL MARSHMALLOWS PINK BOWL",
+        "consequent_name": "SMALL DOLLY MIX DESIGN ORANGE BOWL",
+        "support": 0.012,
+        "confidence": 0.761,
+        "lift": 41.266
+      },
+      {
+        "antecedent_name": "WOODEN TREE CHRISTMAS SCANDINAVIAN",
+        "consequent_name": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+        "support": 0.011,
+        "confidence": 0.79,
+        "lift": 40.415
+      },
+      {
+        "antecedent_name": "SET/10 BLUE SPOTTY PARTY CANDLES",
+        "consequent_name": "SET/10 PINK POLKADOT PARTY CANDLES",
+        "support": 0.012,
+        "confidence": 0.775,
+        "lift": 37.836
+      },
+      {
+        "antecedent_name": "KEY FOB , GARAGE DESIGN",
+        "consequent_name": "KEY FOB , BACK DOOR ",
+        "support": 0.01,
+        "confidence": 0.646,
+        "lift": 36.867
+      },
+      {
+        "antecedent_name": "FELTCRAFT PRINCESS LOLA DOLL",
+        "consequent_name": "FELTCRAFT PRINCESS CHARLOTTE DOLL",
+        "support": 0.01,
+        "confidence": 0.622,
+        "lift": 35.62
+      },
+      {
+        "antecedent_name": "PINK  POLKADOT CUP",
+        "consequent_name": "BLUE POLKADOT CUP",
+        "support": 0.013,
+        "confidence": 0.693,
+        "lift": 35.575
+      },
+      {
+        "antecedent_name": "KEY FOB , GARAGE DESIGN",
+        "consequent_name": "KEY FOB , SHED",
+        "support": 0.012,
+        "confidence": 0.751,
+        "lift": 35.289
+      },
+      {
+        "antecedent_name": "BLUE POLKADOT BOWL",
+        "consequent_name": "PINK POLKADOT BOWL",
+        "support": 0.012,
+        "confidence": 0.665,
+        "lift": 34.397
+      },
+      {
+        "antecedent_name": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+        "consequent_name": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+        "support": 0.014,
+        "confidence": 0.718,
+        "lift": 33.927
+      }
+    ]
+  }
+}

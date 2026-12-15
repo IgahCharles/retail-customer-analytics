@@ -1,0 +1,11 @@
+segment,customers,revenue,median_recency_days,median_orders,median_revenue,share_of_customers,share_of_revenue,action
+Champions,827,8566261.77,8.0,11.0,3889.39,0.1416,0.5204,"Reward them: early access, loyalty perks; ask for reviews and referrals."
+Loyal customers,1155,4645707.0,52.0,8.0,2442.37,0.1978,0.2822,Upsell higher-value products; a loyalty programme.
+Potential loyalists,705,616154.51,23.0,3.0,666.97,0.1207,0.0374,Membership offers and personal recommendations.
+New customers,51,18001.32,10.0,1.0,246.3,0.0087,0.0011,A good welcome and a second-purchase incentive.
+Promising,115,35798.63,37.0,1.0,221.97,0.0197,0.0022,Build the relationship with a small offer.
+Need attention,268,295914.31,106.0,3.0,925.695,0.0459,0.018,"Personalised, limited-time offers."
+About to sleep,382,202879.42,92.0,1.0,358.28,0.0654,0.0123,Reminders and popular products.
+Can't lose them,73,486363.5,311.0,11.0,3574.65,0.0125,0.0295,"Win them back now: personal contact, strong offers."
+At risk,753,945861.69,376.0,3.0,920.71,0.129,0.0575,Personalised reactivation campaigns.
+Hibernating,1510,647308.02,432.0,1.0,270.7,0.2586,0.0393,Low-cost reactivation only.

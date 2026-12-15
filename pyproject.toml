@@ -1,0 +1,10 @@
+[project]
+name = "retail-analytics"
+version = "1.0.0"
+description = "Customer analytics on the UCI Online Retail II data: RFM, cohorts, CLV (BG/NBD + Gamma-Gamma) and market baskets"
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
