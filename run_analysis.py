@@ -154,7 +154,7 @@ def main():
          ("Revenue by country", f"The United Kingdom brings {pct(kpi['uk_share'])} of the revenue (log scale).",
           dashboard.countries(by_country))],
         'Data: D. Chen, <a href="https://archive.ics.uci.edu/dataset/502/online+retail+ii">Online Retail II</a>, '
-        'UCI Machine Learning Repository, CC BY 4.0. Analysis by <a href="https://github.com/IgahCharles">IgahCharles</a>.')
+        'UCI Machine Learning Repository, CC BY 4.0. Analysis by <a href="https://igahcharles.github.io">Charles Igah</a>.')
     (DOCS / "index.html").write_text(page, encoding="utf-8")
     print(f"done in {time.time() - t0:.0f}s")
     print(json.dumps({k: results[k] for k in ("kpi", "retention", "clv")}, indent=1, default=str))
